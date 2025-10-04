@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Task Manager App</title>
+  <style>
+    body {
+      
+      background: url('https://picsum.photos/1600/900');
+      background-size: cover;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: rgba(239, 129, 129, 0.9);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    h1 { text-align: center; }
+
+    .controls {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    input, button {
+      padding: 8px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0
+      ;
+    }
+
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px;
+      margin: 5px 0;
+      background: rgb(82, 183, 230);
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Task Manager</h1>
+
+    <!-- Input for new task -->
+    <div class="controls">
+      <input type="text" id="taskInput" placeholder="Enter task">
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <!-- Search + Sort -->
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search tasks" onkeyup="filterTasks()">
+      <button onclick="sortTasks()">Sort</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+
+    <!-- Counters -->
+    <div class="counters">
+      Total: <span id="total">0</span> | 
+      Completed: <span id="completed">0</span> | 
+      Pending: <span id="pending">0</span>
+    </div>
+  </div>
+
+  
+</body>
+</html>
